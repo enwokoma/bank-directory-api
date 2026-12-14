@@ -1,6 +1,6 @@
 {
   "country": "NGA",
-  "retrieved_on": "2026-11-08",
+  "retrieved_on": "2026-12-14",
   "sources": [
     {
       "name": "Central Bank of Nigeria: Financial Institutions",
@@ -1454,8 +1454,17 @@
       "status": "active",
       "identifiers": {
         "cbn_institution_id": "3317",
-        "nibss_code": "090444",
         "cbn_bank_code": "50138"
+      }
+    },
+    {
+      "id": "boi-microfinance-bank",
+      "name": "BOI Microfinance Bank Limited",
+      "trading_name": "BOI Microfinance Bank Limited",
+      "type": "microfinance",
+      "status": "active",
+      "identifiers": {
+        "cbn_institution_id": "10102"
       }
     },
     {
@@ -7454,6 +7463,16 @@
       }
     },
     {
+      "id": "penn-microfinance-bank",
+      "name": "Penn Microfinance Bank Limited",
+      "trading_name": "Penn Microfinance Bank Limited",
+      "type": "microfinance",
+      "status": "active",
+      "identifiers": {
+        "cbn_institution_id": "10101"
+      }
+    },
+    {
       "id": "pennywise-mfb",
       "name": "PENNYWISE MFB",
       "trading_name": "PENNYWISE MFB",
@@ -7746,6 +7765,16 @@
       }
     },
     {
+      "id": "qc-microfinance-bank",
+      "name": "QC Microfinance Bank Limited",
+      "trading_name": "QC Microfinance Bank Limited",
+      "type": "microfinance",
+      "status": "active",
+      "identifiers": {
+        "cbn_institution_id": "10105"
+      }
+    },
+    {
       "id": "qube-mfb",
       "name": "QUBE MFB",
       "trading_name": "QUBE MFB",
@@ -8014,6 +8043,16 @@
         "cbn_institution_id": "3915",
         "nibss_code": "090547",
         "cbn_bank_code": "50767"
+      }
+    },
+    {
+      "id": "routelink-microfinance-bank",
+      "name": "Routelink Microfinance Bank Limited",
+      "trading_name": "Routelink Microfinance Bank Limited",
+      "type": "microfinance",
+      "status": "active",
+      "identifiers": {
+        "cbn_institution_id": "10103"
       }
     },
     {
@@ -8379,6 +8418,16 @@
       "status": "active",
       "identifiers": {
         "cbn_institution_id": "3946"
+      }
+    },
+    {
+      "id": "snl-microfinance-bank",
+      "name": "SNL Microfinance Bank Limited",
+      "trading_name": "SNL Microfinance Bank Limited",
+      "type": "microfinance",
+      "status": "active",
+      "identifiers": {
+        "cbn_institution_id": "10104"
       }
     },
     {
@@ -9558,6 +9607,16 @@
         "cbn_institution_id": "4036",
         "nibss_code": "090453",
         "cbn_bank_code": "50894"
+      }
+    },
+    {
+      "id": "valuepay-microfinance-bank",
+      "name": "Valuepay Microfinance Bank Limited",
+      "trading_name": "Valuepay Microfinance Bank Limited",
+      "type": "microfinance",
+      "status": "active",
+      "identifiers": {
+        "cbn_institution_id": "10100"
       }
     },
     {
